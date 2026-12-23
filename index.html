@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en" data-type="software">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="page-type" content="software" />
+  <meta name="site-kind" content="software" />
+  <title>VREE — Automated video publishing for multi-Page creators</title>
+  <meta name="description" content="Schedule 9:16 Reels, attach custom covers, post first comments, and collect 72h insights across dozens of authorized Pages." />
+  <link rel="canonical" href="https://vree.cc/" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+  <link rel="manifest" href="./site.webmanifest" />
+  <meta name="theme-color" content="#E11D2E" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://vree.cc/" />
+  <meta property="og:title" content="VREE — Automated video publishing for multi-Page creators" />
+  <meta property="og:description" content="Schedule 9:16 Reels, attach custom covers, post first comments, and collect 72h insights across dozens of authorized Pages." />
+  <meta property="og:image" content="https://vree.cc/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="VREE — Automated video publishing for multi-Page creators" />
+  <meta name="twitter:description" content="Schedule 9:16 Reels, attach custom covers, post first comments, and collect 72h insights across dozens of authorized Pages." />
+  <meta name="twitter:image" content="https://vree.cc/og-image.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./vree.css" />
+</head>
+<body>
+
+  <!-- Floating Glass Pill Navbar -->
+  <div class="nav-shell">
+    <nav class="nav" id="topNav" aria-label="Primary navigation">
+      <a class="nav-brand" href="./">
+        <span class="nav-brand-badge">
+          <svg viewBox="0 0 100 100" aria-hidden="true">
+            <defs>
+              <linearGradient id="vreeNavG" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#E11D2E"/>
+                <stop offset="100%" stop-color="#FF6B00"/>
+              </linearGradient>
+            </defs>
+            <rect width="100" height="100" rx="22" fill="url(#vreeNavG)"/>
+            <g transform="translate(17 17) scale(0.66)" fill="#FFFFFF">
+              <circle cx="47.5" cy="76" r="6.3"/>
+              <circle cx="39.5" cy="63" r="5.5"/><circle cx="32.5" cy="49" r="4.9"/><circle cx="25.5" cy="35" r="4.3"/><circle cx="19.5" cy="21" r="3.6"/>
+              <circle cx="56.5" cy="63" r="5.5"/><circle cx="64.5" cy="49" r="5.0"/><circle cx="72.5" cy="35" r="4.5"/><circle cx="80.5" cy="21" r="3.9"/>
+              <g opacity="0.62"><circle cx="44.5" cy="49" r="2.9"/><circle cx="39.5" cy="35" r="2.7"/><circle cx="60.5" cy="35" r="2.9"/><circle cx="83.5" cy="35" r="2.6"/><circle cx="76" cy="50" r="2.5"/></g>
+            </g>
+          </svg>
+        </span>
+        <span>VREE</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#workspace">Workspace</a>
+        <a href="#pipeline">Pipeline</a>
+        <a href="./privacy/">Privacy</a>
+        <a href="./terms/">Terms</a>
+      </div>
+
+      <div class="nav-right">
+        <span class="nav-status"><i></i>Graph API v25</span>
+        <a class="nav-cta" href="mailto:manhlinhfs@gmail.com">Contact ↗</a>
+        <button class="nav-menu-btn" id="menuOpenBtn" type="button" aria-label="Open menu">≡</button>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Mobile Menu Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="drawer-top">
+      <strong style="letter-spacing:0.08em;font-size:15px;">VREE</strong>
+      <button class="drawer-close" id="menuCloseBtn" type="button" aria-label="Close menu">×</button>
+    </div>
+    <div class="drawer-links">
+      <a href="#workspace" class="drawer-item">Workspace</a>
+      <a href="#pipeline" class="drawer-item">Pipeline</a>
+      <a href="./privacy/" class="drawer-item">Privacy Policy</a>
+      <a href="./terms/" class="drawer-item">Terms of Service</a>
+      <a href="./data-deletion/" class="drawer-item">Data Deletion</a>
+    </div>
+    <a class="btn btn-cream" href="mailto:manhlinhfs@gmail.com">Contact manhlinhfs@gmail.com</a>
+  </div>
+
+  <main>
+    <!-- Screen 1: Warm Atmospheric Hero + Overlapping 3-Column Studio Workbench -->
+    <section class="hero-band">
+      <div class="hero-inner">
+        <div class="hero-eyebrow"><i></i><span>Meta Graph API v25 · Multi-Page Reel Engine</span></div>
+        <h1>Automated video publishing for multi-Page creators</h1>
+        <p class="hero-lede">Schedule 9:16 Reels, attach custom covers, post first comments, and collect 72h insights across dozens of authorized Pages.</p>
+        <div class="hero-actions">
+          <a class="btn btn-cream" href="#workspace">Open workspace ↓</a>
+          <a class="btn btn-glass" href="./privacy/">Privacy policy →</a>
+        </div>
+      </div>
+
+      <div class="workbench-wrap" id="workspace">
+        <div class="app-frame">
+          <!-- Left Column: Channel Directory -->
+          <aside class="pane-left">
+            <div class="pane-head">
+              <h2>Pages</h2>
+              <span class="pane-count" id="pageCount">5 / 100</span>
+            </div>
+            <input class="search-field" id="pageSearch" type="search" placeholder="Filter Pages or niche..." aria-label="Filter Pages" />
+            <div class="filter-tabs" role="tablist" aria-label="Format filter">
+              <button type="button" class="active" data-filter="all">All</button>
+              <button type="button" data-filter="reel">Reels</button>
+              <button type="button" data-filter="video">Video</button>
+            </div>
+            <div class="page-list" id="pageList"></div>
+          </aside>
+
+          <!-- Center Column: Pipeline & Media Stage -->
+          <section class="pane-center" aria-live="polite">
+            <div class="center-crumb">
+              <span id="activeRoute">Meta Graph API v25 / video_reels</span>
+              <span id="activeDuration">58s · 1080×1920 · 60fps</span>
+            </div>
+            <h3 class="center-title" id="activeTitle">Why Rust replaced our video muxer</h3>
+            <div class="center-meta-row">
+              <span class="id-tag" id="activePageId">page_id: 109482716301</span>
+              <span class="pill-status"><i></i><span id="activeBadge">Preflight ready</span></span>
+            </div>
+
+            <div class="stage-split">
+              <div class="reel-thumb" id="activeThumb">
+                <span class="reel-thumb-tag" id="thumbTag">REEL · 9:16</span>
+                <div class="reel-thumb-big" id="thumbBig">58s<br/>60fps</div>
+                <div class="reel-thumb-bar"><span></span></div>
+              </div>
+
+              <div class="track-stack">
+                <div class="track-card primary">
+                  <div class="track-top">
+                    <span class="track-label"><i></i>1. Media Ingest &amp; Upload</span>
+                    <span class="track-val" id="trackUploadVal">rupload · binary stream</span>
+                  </div>
+                  <div class="bars-row" id="barsUpload"></div>
+                </div>
+                <div class="track-card">
+                  <div class="track-top">
+                    <span class="track-label"><i></i>2. Cover 9:16 &amp; First Comment</span>
+                    <span class="track-val" id="trackCoverVal">PNG 1080×1920 · queued</span>
+                  </div>
+                  <div class="bars-row" id="barsCover"></div>
+                </div>
+                <div class="track-card">
+                  <div class="track-top">
+                    <span class="track-label"><i></i>3. Dedup &amp; Rate Guard</span>
+                    <span class="track-val" id="trackGuardVal">pHash unique · BUC 14%</span>
+                  </div>
+                  <div class="bars-row" id="barsGuard"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="spec-line">
+              <span id="specEndpoint">POST /{page_id}/video_reels</span>
+              <span id="specCodec">H.264 High@4.2 · BT.709 · -16 LUFS</span>
+            </div>
+          </section>
+
+          <!-- Right Column: Schedule & Metadata -->
+          <aside class="pane-right">
+            <div class="pane-head">
+              <h2>Schedule &amp; Copy</h2>
+              <span class="pane-count" id="activeNicheTag">TECH</span>
+            </div>
+
+            <div>
+              <div class="field-label">
+                <span>Caption &amp; 5 hashtags</span>
+                <span class="mono" style="font-size:10.5px;color:#ffad78;">1st comment ready</span>
+              </div>
+              <textarea class="caption-box" id="captionBox" aria-label="Post caption"></textarea>
+              <div class="char-count" id="charCount">0 / 2,200</div>
+            </div>
+
+            <div class="mini-grid-2">
+              <div class="stat-field">
+                <span>Slot + Jitter</span>
+                <strong id="slotVal">19:12 GMT+7</strong>
+              </div>
+              <div class="stat-field">
+                <span>Daily Quota</span>
+                <strong id="quotaVal">1 / 30 Reels</strong>
+              </div>
+            </div>
+
+            <button class="btn-apricot" id="preflightBtn" type="button">Run preflight check</button>
+            <div class="preflight-out" id="preflightOut">Idle — click to validate duration, hash, and BUC headroom.</div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: 4-Column 1px Hairline Architecture Grid -->
+    <section class="section" id="pipeline">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Publishing Architecture</div>
+            <h2>Built to keep every Page clean and distinct</h2>
+          </div>
+          <p>Four guardrails sit between each rendered master and the Meta Graph API so high-volume schedules stay reliable.</p>
+        </div>
+
+        <div class="hair-grid">
+          <article class="hair-cell">
+            <span class="cell-idx">01 · ROUTING</span>
+            <h3>Reels ≤90s &amp; Video &gt;90s auto-routing</h3>
+            <p>Each MP4 is inspected before upload. Vertical cuts up to 90 seconds route to <code>/video_reels</code>; longer stories switch cleanly to <code>/videos</code>.</p>
+          </article>
+          <article class="hair-cell">
+            <span class="cell-idx">02 · ORIGINALITY</span>
+            <h3>SHA-256 + pHash dedup gate</h3>
+            <p>Hashes verify every channel receives unique content before entering the queue, eliminating accidental duplicate reposts across connected Pages.</p>
+          </article>
+          <article class="hair-cell">
+            <span class="cell-idx">03 · THROTTLING</span>
+            <h3>Adaptive BUC quota throttling</h3>
+            <p>Reads <code>X-Business-Use-Case-Usage</code> headers on every response, spaces schedules with ±5–15 min jitter, and halts cleanly on token errors.</p>
+          </article>
+          <article class="hair-cell">
+            <span class="cell-idx">04 · INSIGHTS</span>
+            <h3>24h · 72h · 7d insights loop</h3>
+            <p>Captures watch time, completion, shares, and follower deltas at consistent checkpoints to catch reach drops early and refine future topics.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Warm Peach Feature Split with Pulsing 3-Lane Diagram -->
+    <section class="section" style="padding-top:20px;">
+      <div class="wrap">
+        <div class="feature-split">
+          <div class="art-frame" id="diagramFrame">
+            <div class="diagram-head">
+              <button class="pause-btn" id="pauseDiagramBtn" type="button">Pause flow</button>
+            </div>
+            <div class="diagram-flow">
+              <div class="d-node">
+                <small>Input</small>
+                <strong>Studio Master<br/>MP4 + 9:16 PNG</strong>
+              </div>
+              <div class="d-wire"></div>
+              <div class="d-node core">
+                <small>VREE Core</small>
+                <strong>Dedup, Route &amp;<br/>Token Vault</strong>
+              </div>
+              <div class="d-branch-col">
+                <div class="d-wire w1"></div>
+                <div class="d-wire w2"></div>
+                <div class="d-wire w3"></div>
+              </div>
+              <div class="d-lanes">
+                <div class="d-node">
+                  <small>Lane 01</small>
+                  <strong>Reels / Videos API</strong>
+                </div>
+                <div class="d-node">
+                  <small>Lane 02</small>
+                  <strong>Cover &amp; 1st Comment</strong>
+                </div>
+                <div class="d-node">
+                  <small>Lane 03</small>
+                  <strong>72h Insights Collector</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="feature-copy">
+            <div class="section-kicker">End-to-End Flow</div>
+            <h2>One master file in, complete Page release out</h2>
+            <p>Connect only the Pages you administer. VREE handles format checks, thumbnail attachment, CTA first comments, and checkpoint analytics without browser scripts or password sharing.</p>
+
+            <div class="spec-rows">
+              <div class="spec-row">
+                <span>Video output</span>
+                <strong>1080×1920 · 60fps · H.264</strong>
+              </div>
+              <div class="spec-row">
+                <span>Custom cover</span>
+                <strong>POST /{video_id}/thumbnails</strong>
+              </div>
+              <div class="spec-row">
+                <span>Token storage</span>
+                <strong>Encrypted · Never in Git</strong>
+              </div>
+              <div class="spec-row">
+                <span>Deletion SLA</span>
+                <strong>Within 48 hours</strong>
+              </div>
+            </div>
+
+            <a class="btn btn-ink" href="./privacy/">Review privacy policy →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Deep Espresso Compliance & Legal Card -->
+    <section class="section" style="padding-top:28px;">
+      <div class="wrap">
+        <div class="dark-band">
+          <div class="dark-band-grid">
+            <div>
+              <div class="section-kicker">Platform Compliance</div>
+              <h2>OAuth permissions only. Full revocation anytime.</h2>
+              <p>VREE requests strictly the four standard Facebook Pages permissions required to publish videos and read performance stats—never private messages, friend lists, or unrelated personal data.</p>
+              <div class="scope-pills">
+                <span class="scope-pill">pages_show_list</span>
+                <span class="scope-pill">pages_manage_posts</span>
+                <span class="scope-pill">pages_read_engagement</span>
+                <span class="scope-pill">pages_manage_engagement</span>
+              </div>
+            </div>
+
+            <div class="legal-cards">
+              <a class="legal-link-card" href="./privacy/">
+                <div>
+                  <strong>Privacy Policy</strong>
+                  <span>Exact API scopes, encryption, retention, and contact details.</span>
+                </div>
+                <em>/privacy →</em>
+              </a>
+              <a class="legal-link-card" href="./terms/">
+                <div>
+                  <strong>Terms of Service</strong>
+                  <span>Publishing compliance, originality rules, and responsibilities.</span>
+                </div>
+                <em>/terms →</em>
+              </a>
+              <a class="legal-link-card" href="./data-deletion/">
+                <div>
+                  <strong>User Data Deletion</strong>
+                  <span>Revoke access in Facebook or request full record removal in 48h.</span>
+                </div>
+                <em>/data-deletion →</em>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="nav-brand" href="./" style="color:#fff5ec;">
+            <span class="nav-brand-badge">
+              <svg viewBox="0 0 100 100" aria-hidden="true">
+                <rect width="100" height="100" rx="22" fill="url(#vreeNavG)"/>
+                <g transform="translate(17 17) scale(0.66)" fill="#FFFFFF">
+                  <circle cx="47.5" cy="76" r="6.3"/>
+                  <circle cx="39.5" cy="63" r="5.5"/><circle cx="32.5" cy="49" r="4.9"/><circle cx="25.5" cy="35" r="4.3"/><circle cx="19.5" cy="21" r="3.6"/>
+                  <circle cx="56.5" cy="63" r="5.5"/><circle cx="64.5" cy="49" r="5.0"/><circle cx="72.5" cy="35" r="4.5"/><circle cx="80.5" cy="21" r="3.9"/>
+                  <g opacity="0.62"><circle cx="44.5" cy="49" r="2.9"/><circle cx="39.5" cy="35" r="2.7"/><circle cx="60.5" cy="35" r="2.9"/><circle cx="83.5" cy="35" r="2.6"/><circle cx="76" cy="50" r="2.5"/></g>
+                </g>
+              </svg>
+            </span>
+            <span>VREE</span>
+          </a>
+          <p class="footer-brand-desc">Multi-channel vertical video publishing, cover attachment, and 72h insights built on official platform APIs.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Product</h4>
+          <a href="#workspace">Workspace</a>
+          <a href="#pipeline">Pipeline Architecture</a>
+          <a href="mailto:manhlinhfs@gmail.com">Contact Team</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="./privacy/">Privacy Policy</a>
+          <a href="./terms/">Terms of Service</a>
+          <a href="./data-deletion/">Data Deletion</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 VREE (vree.cc)</span>
+        <span class="mono">manhlinhfs@gmail.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const PAGES = [
+      {
+        id: "109482716301",
+        code: "KN",
+        name: "Kỷ Nguyên Công Nghệ",
+        niche: "TECH",
+        format: "reel",
+        route: "Meta Graph API v25 / video_reels",
+        endpoint: "POST /{page_id}/video_reels",
+        duration: "58s",
+        title: "Why Rust replaced our video muxer",
+        badge: "Preflight ready",
+        thumbBg: "linear-gradient(155deg, #e11d2e 0%, #ff6b00 100%)",
+        thumbTag: "REEL · 9:16",
+        thumbBig: "58s\n60fps",
+        uploadVal: "rupload · 34.2 MB",
+        coverVal: "PNG 1080×1920 · queued",
+        guardVal: "pHash unique · BUC 14%",
+        slot: "19:12 GMT+7",
+        quota: "1 / 30 Reels",
+        caption: "How switching one mux stage to Rust shaved 41% off render time without sacrificing H.264 quality.\n\n#kncntech #rust #ffmpeg #videoeng #reels",
+        color: "linear-gradient(135deg,#e11d2e,#ff6b00)",
+        bars: [12, 18, 10, 22, 15, 20, 14, 21, 16, 12, 19, 22, 14, 17, 11, 20]
+      },
+      {
+        id: "109482716302",
+        code: "FB",
+        name: "FinBrief Daily",
+        niche: "FINANCE",
+        format: "reel",
+        route: "Meta Graph API v25 / video_reels",
+        endpoint: "POST /{page_id}/video_reels",
+        duration: "74s",
+        title: "Cloud egress bills explained in 74 seconds",
+        badge: "Scheduled",
+        thumbBg: "linear-gradient(155deg, #9a3412 0%, #f97316 100%)",
+        thumbTag: "REEL · 9:16",
+        thumbBig: "74s\n60fps",
+        uploadVal: "rupload · 42.8 MB",
+        coverVal: "PNG 1080×1920 · attached",
+        guardVal: "pHash unique · BUC 9%",
+        slot: "12:08 GMT+7",
+        quota: "2 / 30 Reels",
+        caption: "Where egress fees actually hide across multi-region object storage—and why zero-egress buckets change unit economics.\n\n#finbrief #cloudcost #saas #r2 #shorts",
+        color: "linear-gradient(135deg,#9a3412,#ea580c)",
+        bars: [9, 14, 19, 13, 21, 17, 12, 22, 18, 11, 16, 20, 15, 13, 18, 10]
+      },
+      {
+        id: "109482716303",
+        code: "HB",
+        name: "Hardware Bench",
+        niche: "HARDWARE",
+        format: "video",
+        route: "Meta Graph API v25 / videos (>90s fallback)",
+        endpoint: "POST /{page_id}/videos",
+        duration: "108s",
+        title: "Testing local GPU encodes under sustained load",
+        badge: "Long-form routed",
+        thumbBg: "linear-gradient(155deg, #3b1c0e 0%, #c2410c 100%)",
+        thumbTag: "VIDEO · 108s",
+        thumbBig: "108s\nAUTO",
+        uploadVal: "resumable · 68.5 MB",
+        coverVal: "PNG 1080×1920 · queued",
+        guardVal: "pHash unique · BUC 11%",
+        slot: "20:19 GMT+7",
+        quota: "1 / 12 Videos",
+        caption: "Over 90 seconds, VREE automatically routes to the Page Videos API so vertical deep dives publish cleanly without duration errors.\n\n#hardware #gpu #encoding #av #studio",
+        color: "linear-gradient(135deg,#431407,#c2410c)",
+        bars: [15, 11, 20, 18, 9, 22, 14, 16, 21, 12, 18, 10, 20, 16, 13, 19]
+      },
+      {
+        id: "109482716304",
+        code: "MC",
+        name: "Motion Craft Studio",
+        niche: "DESIGN",
+        format: "reel",
+        route: "Meta Graph API v25 / video_reels",
+        endpoint: "POST /{page_id}/video_reels",
+        duration: "46s",
+        title: "Why flat solid cards beat noisy glass UI",
+        badge: "Preflight ready",
+        thumbBg: "linear-gradient(155deg, #7f1d1d 0%, #ef4444 100%)",
+        thumbTag: "REEL · 9:16",
+        thumbBig: "46s\n60fps",
+        uploadVal: "rupload · 26.4 MB",
+        coverVal: "PNG 1080×1920 · ready",
+        guardVal: "pHash unique · BUC 6%",
+        slot: "17:44 GMT+7",
+        quota: "1 / 30 Reels",
+        caption: "Contrast, hairline borders, and warm shadows keep mobile typography sharp even after social video compression.\n\n#motiondesign #uiux #typography #reels #craft",
+        color: "linear-gradient(135deg,#7f1d1d,#ef4444)",
+        bars: [10, 16, 22, 14, 19, 12, 18, 20, 11, 15, 21, 17, 9, 16, 14, 22]
+      },
+      {
+        id: "109482716305",
+        code: "DS",
+        name: "DevOps Signals",
+        niche: "DEVOPS",
+        format: "video",
+        route: "Meta Graph API v25 / videos (>90s fallback)",
+        endpoint: "POST /{page_id}/videos",
+        duration: "96s",
+        title: "Zero-duplicate queues with Redis locks",
+        badge: "Long-form routed",
+        thumbBg: "linear-gradient(155deg, #1f2937 0%, #b45309 100%)",
+        thumbTag: "VIDEO · 96s",
+        thumbBig: "96s\nAUTO",
+        uploadVal: "resumable · 54.1 MB",
+        coverVal: "PNG 1080×1920 · queued",
+        guardVal: "pHash unique · BUC 8%",
+        slot: "08:23 GMT+7",
+        quota: "1 / 12 Videos",
+        caption: "How idempotency keys and distributed locks prevent double-posting and token race conditions across distributed workers.\n\n#devops #redis #queues #architecture #backend",
+        color: "linear-gradient(135deg,#292524,#d97706)",
+        bars: [18, 12, 15, 21, 13, 17, 22, 10, 19, 14, 16, 11, 20, 15, 18, 12]
+      }
+    ];
+
+    let activeId = PAGES[0].id;
+    let activeFilter = "all";
+    let searchQuery = "";
+
+    const pageListEl = document.getElementById("pageList");
+    const pageCountEl = document.getElementById("pageCount");
+    const captionBox = document.getElementById("captionBox");
+    const charCount = document.getElementById("charCount");
+    const preflightOut = document.getElementById("preflightOut");
+
+    function renderBars(el, heights, litCount, cls) {
+      el.innerHTML = heights.map((h, i) => `<span class="${i < litCount ? cls : ""}" style="height:${h}px"></span>`).join("");
+    }
+
+    function updateCharCount() {
+      charCount.textContent = `${captionBox.value.length} / 2,200`;
+    }
+
+    function selectPage(id) {
+      const p = PAGES.find((x) => x.id === id) || PAGES[0];
+      activeId = p.id;
+      document.getElementById("activeRoute").textContent = p.route;
+      document.getElementById("activeDuration").textContent = `${p.duration} · 1080×1920 · 60fps`;
+      document.getElementById("activeTitle").textContent = p.title;
+      document.getElementById("activePageId").textContent = `page_id: ${p.id}`;
+      document.getElementById("activeBadge").textContent = p.badge;
+      document.getElementById("activeThumb").style.background = p.thumbBg;
+      document.getElementById("thumbTag").textContent = p.thumbTag;
+      document.getElementById("thumbBig").innerHTML = p.thumbBig.replace("\n", "<br/>");
+      document.getElementById("trackUploadVal").textContent = p.uploadVal;
+      document.getElementById("trackCoverVal").textContent = p.coverVal;
+      document.getElementById("trackGuardVal").textContent = p.guardVal;
+      document.getElementById("specEndpoint").textContent = p.endpoint;
+      document.getElementById("activeNicheTag").textContent = p.niche;
+      document.getElementById("slotVal").textContent = p.slot;
+      document.getElementById("quotaVal").textContent = p.quota;
+      captionBox.value = p.caption;
+      updateCharCount();
+
+      renderBars(document.getElementById("barsUpload"), p.bars, 12, "lit");
+      renderBars(document.getElementById("barsCover"), [...p.bars].reverse(), 10, "lit-muted");
+      renderBars(document.getElementById("barsGuard"), p.bars.map((v) => Math.max(6, v - 3)), 14, "lit-muted");
+
+      preflightOut.className = "preflight-out";
+      preflightOut.textContent = "Idle — click to validate duration, hash, and BUC headroom.";
+      renderList();
+    }
+
+    function renderList() {
+      const q = searchQuery.trim().toLowerCase();
+      const filtered = PAGES.filter((p) => {
+        if (activeFilter !== "all" && p.format !== activeFilter) return false;
+        if (q && !(p.name.toLowerCase().includes(q) || p.niche.toLowerCase().includes(q))) return false;
+        return true;
+      });
+      pageCountEl.textContent = `${filtered.length} / 100`;
+      pageListEl.innerHTML = filtered.map((p) => `
+        <button type="button" class="page-item ${p.id === activeId ? "active" : ""}" data-id="${p.id}">
+          <span class="page-item-meta">
+            <span class="niche-dot" style="background:${p.color};">${p.code}</span>
+            <span>
+              <span class="page-name">${p.name}</span>
+              <span class="page-kind">${p.niche} · ${p.format === "reel" ? "Reel" : "Video"}</span>
+            </span>
+          </span>
+          <span class="page-chev">›</span>
+        </button>
+      `).join("");
+    }
+
+    pageListEl.addEventListener("click", (e) => {
+      const btn = e.target.closest(".page-item");
+      if (btn) selectPage(btn.dataset.id);
+    });
+
+    document.getElementById("pageSearch").addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      renderList();
+    });
+
+    document.querySelectorAll(".filter-tabs button").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-tabs button").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeFilter = btn.dataset.filter;
+        renderList();
+      });
+    });
+
+    captionBox.addEventListener("input", updateCharCount);
+
+    document.getElementById("preflightBtn").addEventListener("click", () => {
+      const p = PAGES.find((x) => x.id === activeId) || PAGES[0];
+      preflightOut.className = "preflight-out ok";
+      preflightOut.textContent = `✓ PASS · ${p.format === "reel" ? "/video_reels" : "/videos (>90s)"} · pHash unique · 1080×1920 H.264 · Ready for ${p.slot}`;
+    });
+
+    // Diagram pause toggle
+    const diagramFrame = document.getElementById("diagramFrame");
+    const pauseBtn = document.getElementById("pauseDiagramBtn");
+    pauseBtn.addEventListener("click", () => {
+      const paused = diagramFrame.classList.toggle("paused");
+      pauseBtn.textContent = paused ? "Resume flow" : "Pause flow";
+    });
+
+    // Scroll-aware navbar theme flip
+    const topNav = document.getElementById("topNav");
+    const heroBand = document.querySelector(".hero-band");
+    const onScroll = () => {
+      const threshold = (heroBand ? heroBand.offsetHeight : 600) - 90;
+      topNav.classList.toggle("on-light", window.scrollY > threshold);
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+
+    // Mobile drawer
+    const drawer = document.getElementById("mobileDrawer");
+    document.getElementById("menuOpenBtn").addEventListener("click", () => {
+      drawer.classList.add("open");
+      drawer.setAttribute("aria-hidden", "false");
+    });
+    const closeDrawer = () => {
+      drawer.classList.remove("open");
+      drawer.setAttribute("aria-hidden", "true");
+    };
+    document.getElementById("menuCloseBtn").addEventListener("click", closeDrawer);
+    drawer.querySelectorAll(".drawer-item").forEach((a) => a.addEventListener("click", closeDrawer));
+
+    selectPage(PAGES[0].id);
+  </script>
+</body>
+</html>

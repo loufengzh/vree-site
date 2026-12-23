@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en" data-type="software">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Data Deletion — VREE</title>
+  <link rel="canonical" href="https://vree.cc/data-deletion/" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png" />
+  <meta name="theme-color" content="#E11D2E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../vree.css" />
+</head>
+<body>
+  <div class="nav-shell">
+    <nav class="nav on-light" aria-label="Primary navigation">
+      <a class="nav-brand" href="../">
+        <span class="nav-brand-badge">
+          <svg viewBox="0 0 100 100" aria-hidden="true">
+            <defs><linearGradient id="vgD" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#E11D2E"/><stop offset="100%" stop-color="#FF6B00"/></linearGradient></defs>
+            <rect width="100" height="100" rx="22" fill="url(#vgD)"/>
+            <g transform="translate(17 17) scale(0.66)" fill="#FFFFFF">
+              <circle cx="47.5" cy="76" r="6.3"/><circle cx="39.5" cy="63" r="5.5"/><circle cx="32.5" cy="49" r="4.9"/><circle cx="25.5" cy="35" r="4.3"/><circle cx="19.5" cy="21" r="3.6"/>
+              <circle cx="56.5" cy="63" r="5.5"/><circle cx="64.5" cy="49" r="5.0"/><circle cx="72.5" cy="35" r="4.5"/><circle cx="80.5" cy="21" r="3.9"/>
+              <g opacity="0.62"><circle cx="44.5" cy="49" r="2.9"/><circle cx="39.5" cy="35" r="2.7"/><circle cx="60.5" cy="35" r="2.9"/><circle cx="83.5" cy="35" r="2.6"/><circle cx="76" cy="50" r="2.5"/></g>
+            </g>
+          </svg>
+        </span>
+        <span>VREE</span>
+      </a>
+      <div class="nav-links">
+        <a href="../">Home</a>
+        <a href="../privacy/">Privacy</a>
+        <a href="../terms/">Terms</a>
+        <a class="active" href="../data-deletion/">Deletion</a>
+      </div>
+      <div class="nav-right">
+        <a class="nav-cta" href="mailto:manhlinhfs@gmail.com">Contact ↗</a>
+        <button class="nav-menu-btn" id="menuOpenBtn" type="button" aria-label="Open menu">≡</button>
+      </div>
+    </nav>
+  </div>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="drawer-top">
+      <strong style="letter-spacing:0.08em;font-size:15px;">VREE</strong>
+      <button class="drawer-close" id="menuCloseBtn" type="button" aria-label="Close menu">×</button>
+    </div>
+    <div class="drawer-links">
+      <a href="../">Home</a>
+      <a href="../privacy/">Privacy Policy</a>
+      <a href="../terms/">Terms of Service</a>
+      <a href="../data-deletion/">Data Deletion</a>
+    </div>
+    <a class="btn btn-cream" href="mailto:manhlinhfs@gmail.com">Contact manhlinhfs@gmail.com</a>
+  </div>
+
+  <main class="legal-main">
+    <div class="legal-kicker">Meta Platform Compliance · vree.cc</div>
+    <h1>User Data Deletion</h1>
+    <p class="legal-intro">Revoke API access immediately or request permanent removal of all Page tokens, publishing logs, and stored metrics tied to <strong>VREE</strong>.</p>
+
+    <article class="legal-card">
+      <h2>Option 1 — Revoke VREE directly on Facebook</h2>
+      <ol>
+        <li>Open your Facebook account and navigate to <strong>Settings &amp; Privacy → Settings</strong>.</li>
+        <li>Open <strong>Business Integrations</strong> (or <strong>Apps and Websites</strong>).</li>
+        <li>Find <strong>VREE</strong> in the list of connected apps.</li>
+        <li>Click <strong>Remove</strong> to immediately invalidate all issued access tokens.</li>
+      </ol>
+    </article>
+
+    <article class="legal-card">
+      <h2>Option 2 — Request permanent deletion (48-hour SLA)</h2>
+      <p>Send an email to <a href="mailto:manhlinhfs@gmail.com?subject=VREE%20Data%20Deletion%20Request">manhlinhfs@gmail.com</a> with the subject <strong>“VREE Data Deletion Request”</strong> and include the Facebook Page ID or Page name associated with your connection.</p>
+      <p>Within <strong>48 hours</strong>, all encrypted tokens, queued metadata, scheduling records, and stored insights tied to that Page will be permanently deleted, and confirmation will be sent by email.</p>
+    </article>
+
+    <article class="legal-card">
+      <h2>Published Content Note</h2>
+      <p>Videos already published publicly to a Facebook Page stay on Facebook until you delete them directly inside your Page management tools.</p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-bottom" style="padding-top:0;border:none;">
+        <span>© 2026 VREE (vree.cc)</span>
+        <span><a href="../privacy/" style="color:#c4afa1;text-decoration:none;margin-right:16px;">Privacy</a><a href="../terms/" style="color:#c4afa1;text-decoration:none;">Terms</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const d = document.getElementById("mobileDrawer");
+    document.getElementById("menuOpenBtn").onclick = () => d.classList.add("open");
+    document.getElementById("menuCloseBtn").onclick = () => d.classList.remove("open");
+  </script>
+</body>
+</html>
